@@ -40,10 +40,8 @@ npm install
 npx expo start
 ```
 
-## Project Team
-- Rohini A – Team Lead
-- Dharshika
-- Sailaja
+## Project Developer
+- Rohini A
 
 ## Project Information
 - Project Name: TaskMate
