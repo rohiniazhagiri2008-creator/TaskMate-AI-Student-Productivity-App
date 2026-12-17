@@ -1,0 +1,13 @@
+{
+  "name": "ai-productive",
+  "version": "1.0.0",
+  "description": "An AI-powered app designed to help students manage their daily academic activities.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
