@@ -47,3 +47,32 @@ npx expo start
 - Project Name: TaskMate
 - Project Type: AI Student Productivity App
 - Internship Project Code: P03
+
+## Application Screenshots
+
+### Screen 1
+![TaskMate Screen 1](screenshots/taskmate1.jpeg)
+
+### Screen 2
+![TaskMate Screen 2](screenshots/taskmate2.jpeg)
+
+### Screen 3
+![TaskMate Screen 3](screenshots/taskmate3.jpeg)
+
+### Screen 4
+![TaskMate Screen 4](screenshots/taskmate4.jpeg)
+
+### Screen 5
+![TaskMate Screen 5](screenshots/taskmate5.jpeg)
+
+### Screen 6
+![TaskMate Screen 6](screenshots/taskmate6.jpeg)
+
+### Screen 7
+![TaskMate Screen 7](screenshots/taskmate7.jpeg)
+
+### Screen 8
+![TaskMate Screen 8](screenshots/taskmate8.jpeg)
+
+### Screen 9
+![TaskMate Screen 9](screenshots/taskmate9.jpeg)
